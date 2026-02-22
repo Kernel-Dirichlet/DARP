@@ -1,4 +1,4 @@
-# DARP — Differentiable Adaptive RAG Pipeline
+# DARP — **D**ifferentiable **A**ugmented **R**etrieval **P**ipeline
 
 A fully **end-to-end differentiable** Retrieval-Augmented Generation pipeline with active learning. Gradients flow from a learned reward model back through the retriever and indexer, enabling the entire system to improve from user feedback.
 

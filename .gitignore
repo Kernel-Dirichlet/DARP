@@ -33,6 +33,14 @@ checkpoints/
 logs/
 
 # ──────────────────────────────────────────────
+# Corpus / text data (too large for repo)
+# ──────────────────────────────────────────────
+medical_text_data
+corpus/
+*.txt
+!requirements.txt
+
+# ──────────────────────────────────────────────
 # HuggingFace cache (tokenizer downloads)
 # ──────────────────────────────────────────────
 .cache/
