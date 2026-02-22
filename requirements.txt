@@ -1,0 +1,5 @@
+torch
+pytorch-metric-learning
+transformers
+ollama
+nltk 
